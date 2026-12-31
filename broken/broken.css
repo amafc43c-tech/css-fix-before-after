@@ -1,0 +1,151 @@
+/* =========================================================
+   النسخة المكسورة — أنماط الديسكتوب مفيش غيرها
+   كل مشكلة هنا مقصودة، ومرقّمة في التعليقات
+   ========================================================= */
+
+body{
+  margin:0;
+  font-family:"Segoe UI",Tahoma,Arial,sans-serif;
+  background:#fdfaf4;
+  color:#241a12;
+}
+
+/* 2: عرض ثابت أوسع من شاشة الموبايل */
+.container{
+  width:1180px;
+  margin:0 auto;
+}
+
+.header{
+  background:#5c1f1f;
+  color:#fff;
+  height:70px;
+  padding:0 20px;
+}
+
+.logo{
+  float:right;
+  font-size:22px;
+  font-weight:bold;
+  line-height:70px;
+}
+
+.nav{
+  float:left;
+  line-height:70px;
+}
+
+/* 6: لينكات 14px بدون padding، مساحة دوس صغيرة */
+.nav a{
+  color:#fff;
+  text-decoration:none;
+  font-size:14px;
+  margin-left:10px;
+}
+
+.hero{
+  position:relative;
+  padding:30px 20px 20px;
+  background:#f7ead6;
+  overflow:visible;
+}
+
+/* 3: صورة بعرض ثابت 1000px */
+.hero-img{
+  width:1000px;
+  height:300px;
+  background:linear-gradient(135deg,#c98b3a,#8a4b1f);
+  border-radius:8px;
+}
+
+.hero h1{
+  font-size:26px;
+  margin:16px 0 8px;
+}
+
+.hero p{
+  font-size:13px;
+  color:#4a3a2a;
+  width:700px;
+}
+
+/* 8: زر مطلق فوق المحتوى */
+.book-btn{
+  position:absolute;
+  top:14px;
+  left:20px;
+  background:#b8860b;
+  color:#fff;
+  padding:6px 14px;
+  font-size:12px;
+  text-decoration:none;
+  border-radius:4px;
+}
+
+.section{
+  padding:24px 20px;
+}
+
+.section h2{
+  font-size:20px;
+  margin:0 0 14px;
+}
+
+/* 4: أعمدة float */
+.menu-grid{
+  overflow:hidden;
+}
+
+.menu-card{
+  float:right;
+  width:360px;
+  margin-left:20px;
+  background:#fff;
+  border:1px solid #e8dccb;
+  padding:14px;
+}
+
+.menu-card h3{
+  font-size:16px;
+  margin:0 0 10px;
+}
+
+.menu-card ul{
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+
+.menu-card li{
+  display:flex;
+  justify-content:space-between;
+  font-size:12px;
+  padding:6px 0;
+  border-bottom:1px dashed #e8dccb;
+}
+
+/* 5: خطوط صغيرة */
+.small{
+  font-size:11px;
+  line-height:1.6;
+  width:900px;
+  margin:0 0 10px;
+}
+
+.small-link{
+  font-size:11px;
+  color:#5c1f1f;
+}
+
+/* 7: فوتر ثابت بيغطي المحتوى */
+.footer{
+  position:fixed;
+  bottom:0;
+  right:0;
+  left:0;
+  background:#5c1f1f;
+  color:#fff;
+  font-size:11px;
+  padding:10px;
+  text-align:center;
+}

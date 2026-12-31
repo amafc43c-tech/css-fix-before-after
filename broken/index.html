@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مطعم الواحة — النسخة المكسورة</title>
+<!-- المشكلة 1: مفيش وسم viewport هنا، فالصفحة بتتعرض بعرض الديسكتوب على الموبايل -->
+<link rel="stylesheet" href="broken.css">
+</head>
+<body>
+
+<!-- المشكلة 2: الحاوية عرضها ثابت 1180px -->
+<div class="container">
+
+  <div class="header">
+    <div class="logo">مطعم الواحة</div>
+    <div class="nav">
+      <a href="#menu">المنيو</a>
+      <a href="#about">عن المطعم</a>
+      <a href="#hours">المواعيد</a>
+      <a href="#contact">تواصل</a>
+      <a href="#contact">احجز طاولة</a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <!-- المشكلة 3: صورة بعرض ثابت 1000px -->
+    <div class="hero-img"></div>
+    <!-- المشكلة 8: زر مطلق فوق العنوان -->
+    <a class="book-btn" href="#contact">احجز الآن</a>
+    <h1>أكل بيتي على أصوله</h1>
+    <p>مشويات طازة، طواجن، ومشروبات بلدية. في قلب المنيا، من 1998.</p>
+  </div>
+
+  <div class="section" id="menu">
+    <h2>المنيو</h2>
+
+    <!-- المشكلة 4: أعمدة float -->
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>المشويات</h3>
+        <ul>
+          <li><span>كباب</span><b>180 ج</b></li>
+          <li><span>كفتة</span><b>160 ج</b></li>
+          <li><span>شيش طاووق</span><b>170 ج</b></li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3>الطواجن</h3>
+        <ul>
+          <li><span>طاجن بامية</span><b>120 ج</b></li>
+          <li><span>طاجن مكرونة</span><b>110 ج</b></li>
+          <li><span>طاجن لحم</span><b>210 ج</b></li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3>المشروبات</h3>
+        <ul>
+          <li><span>شاي</span><b>20 ج</b></li>
+          <li><span>عصير مانجا</span><b>45 ج</b></li>
+          <li><span>قهوة تركي</span><b>30 ج</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="about">
+    <h2>عن المطعم</h2>
+    <!-- المشكلة 5: خط 11px -->
+    <p class="small">المطعم بدأ سنة 1998 كمشروع عائلي صغير، وكبر مع أهل المنيا. كل حاجة بتتحضر في نفس اليوم، واللحمة بتتوصى طازة كل صباح. عندنا قاعة عائلية، وقاعة للطلبة، وطلبات تيك أواي.</p>
+    <p class="small">بنقبل الحجوزات للمناسبات الصغيرة، وبنوفر منيو خاص للعزومات. كلمنا قبلها بيوم على الأقل.</p>
+  </div>
+
+  <div class="section" id="hours">
+    <h2>المواعيد</h2>
+    <p class="small">السبت – الخميس: 12 الظهر لحد 1 بالليل</p>
+    <p class="small">الجمعة: 2 العصر لحد 1 بالليل</p>
+  </div>
+
+  <div class="section" id="contact">
+    <h2>تواصل معانا</h2>
+    <p class="small">شارع الجمهورية، المنيا — ت: 0100 000 0000</p>
+    <a class="small-link" href="#menu">شوف المنيو تاني</a>
+  </div>
+
+</div>
+
+<!-- المشكلة 7: فوتر ثابت بيغطي المحتوى -->
+<div class="footer">© 2026 مطعم الواحة — صفحة نموذجية</div>
+
+</body>
+</html>
